@@ -1,0 +1,7 @@
+App_Data/
+node_modules/
+logs/
+*.log
+.env
+.env.*
+*.bak*
